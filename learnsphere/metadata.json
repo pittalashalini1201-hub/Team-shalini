@@ -1,0 +1,5 @@
+{
+  "name": "LearnSphere",
+  "description": "Generative AI–Powered Machine Learning Learning System providing personalized ML education through text, code, audio, and visual explanations.",
+  "requestFramePermissions": ["microphone"]
+}
